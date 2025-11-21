@@ -1,0 +1,26 @@
+body {
+  background-color: whitesmoke;
+
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.slick-slide>div {
+  /* margin: 15px 10px 15px; */
+  margin: 25px 7px 25px;
+}
+
+/* Hide default slick-prev and slick-next arrows */
+.slick-slider .slick-prev,
+.slick-slider .slick-next {
+  display: none !important;
+}

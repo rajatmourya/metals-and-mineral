@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"12a9cde20c174701a4f0450c299bae61","collectionName":"m_drugs_info","type":"collection"}

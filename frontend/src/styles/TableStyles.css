@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'DV-TTYogesh Normal';
+    src: url('../fonts/DV-TTYogesh-Normal.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+  .custom-font-table {
+    /* font-family: 'DV-TTYogesh Normal', sans-serif; */
+    border: 1px solid black;
+  }
+
+  .custom-font-table th {
+    border: 1px solid black; /* Add a border to the table header cells */
+    padding: 8px; /* Add some padding for spacing */
+  }
+
+  .custom-font-table td {
+    border: 1px solid black; /* Add a border to the table data cells */
+    padding: 8px; /* Add some padding for spacing */
+  }
+  
